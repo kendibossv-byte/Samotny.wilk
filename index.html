@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111018">
+    <meta name="description" content="Nocne.Dźwięki — radio na spokojne wieczory i długie noce.">
+    <title>Nocne.Dźwięki — radio online</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./config.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Nocne.Dźwięki — strona główna">
+          <span class="wordmark-mark" aria-hidden="true">N</span>
+          <span>Nocne<span class="wordmark-dot">.</span>Dźwięki</span>
+        </a>
+        <a class="admin-link" id="adminLink" href="#">Panel administracyjny <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> RADIO ONLINE</p>
+          <h1 id="pageTitle">Zostań chwilę.<br><span>Reszta może poczekać.</span></h1>
+          <p class="intro">Spokojne dźwięki na późne godziny. Włącz radio, zwolnij i posłuchaj.</p>
+
+          <div class="player">
+            <audio id="radioAudio" preload="none"></audio>
+            <button class="play-button" id="playButton" type="button" aria-label="Słuchaj radia">
+              <span class="play-icon" id="playIcon" aria-hidden="true">▶</span>
+              <span id="playText">SŁUCHAJ RADIA</span>
+            </button>
+            <p class="player-status" id="playerStatus" role="status" aria-live="polite">Gotowy, kiedy Ty.</p>
+          </div>
+        </div>
+
+        <div class="moon-scene" aria-hidden="true">
+          <div class="moon"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <span class="star star-one">✦</span>
+          <span class="star star-two">✧</span>
+          <span class="star star-three">·</span>
+          <div class="horizon"></div>
+          <div class="hill hill-back"></div>
+          <div class="hill hill-front"></div>
+          <div class="scene-caption">cisza ma swój rytm</div>
+        </div>
+      </section>
+
+      <section class="now-playing" aria-label="Teraz gramy">
+        <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="track-copy">
+          <p class="track-kicker">TERAZ GRAMY</p>
+          <h2 id="trackTitle">Nocne.Dźwięki</h2>
+          <p id="trackArtist">Na antenie</p>
+        </div>
+        <span class="on-air">ON AIR</span>
+      </section>
+
+      <footer class="footer">
+        <span>Dobry wieczór. Dobra muzyka.</span>
+        <span>© <span id="year"></span> Nocne.Dźwięki</span>
+      </footer>
+    </main>
+  </body>
+</html>
